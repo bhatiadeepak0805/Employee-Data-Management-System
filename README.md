@@ -107,4 +107,3 @@ Employee-Data-Management-System/
 * **AWS Glue** — ETL processing
 * **Amazon Athena** — Data querying
 * **Amazon EC2** — Infrastructure for project components
->>>>>>> e6e58cb (Add data engineering project)
